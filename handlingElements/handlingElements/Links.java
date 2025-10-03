@@ -1,0 +1,22 @@
+package handlingElements;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+
+public class Links {
+
+	public static void main(String[] args) throws InterruptedException {
+		System.setProperty("webdriver.chrome.driver", "D:\\Drivers\\webDrivers\\chromedriver.exe");
+		WebDriver d=new ChromeDriver();
+		d.manage().window().maximize();
+		d.get("https://www.facebook.com/");
+		Thread.sleep(2000);
+		d.findElement(By.xpath("//div[@class='_6ltj']/a")).click();
+		//click() method is used to click any link or button.
+		Thread.sleep(3000);
+		d.close();
+	}
+
+}
